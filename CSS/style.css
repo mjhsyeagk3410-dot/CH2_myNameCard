@@ -1,0 +1,59 @@
+header {
+  display: flex;
+  border-bottom: 1px solid;
+}
+
+/* .info:hover {
+  text-decoration: underline;
+} */
+
+.profile-head {
+  width: min(100%, 500px);
+  font-family: "Malgun Gothic";
+  line-height: 1.5;
+  text-align: left;
+}
+
+nav ul {
+  display: flex;
+  border-bottom: 1px solid;
+}
+
+.contact-body {
+  width: min(100%, 500px);
+  font-family: "Malgun Gothic";
+  line-height: 1;
+  margin: 10px auto;
+  border: 1px solid #86434b;
+  border-radius: 5px;
+  box-shadow: 1px 1px 1px #94535c;
+}
+
+/* body {
+    background:#EED98B;
+    #008491
+    #BDC8D2
+    #2E6899
+    #FFA897
+} */
+body {
+  background: #bdc8d2;
+  font-family: "Malgun Gothic";
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+.profile-body {
+  width: min(100%, 500px);
+  margin: 10px auto;
+  border: 3px solid #86434b;
+  border-radius: 10px;
+  box-shadow: 4px 2px 3px #94535c;
+  background-color: #bcb2b2;
+}
+
+.interest-body {
+  width: min(100%, 500px);
+  margin: 10px auto;
+  color: #2c3e50;
+}
