@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>서재홍 (JaeHong Seo)</title>
+    <link rel="stylesheet" href="CSS/style.css">
+  </head>
+  <body>
+    <header>
+        <nav>
+            <p><h2> 서재홍 (JaeHong Seo)</h2></p>
+            <p> 소프트스킬과 하드스킬을 모두 탑재한 개발자</p>
+            <p> <a href="#profile">기본 정보</a> | <a href="#about">소개</a> | <a href="#interest">관심사</a> | <a href="#hobby">취미</a> | <a href="#contact">연락처</a> | <a href="#comment">한마디</a></p>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <section id="profile">
+            <h2>기본 정보</h2>
+            <p><img src="./images/image1.png" alt="서재홍의 프로필 사진" width="100"/></p>
+            <p>서재홍의 기본정보</p>
+            <p><b>이름</b> 서재홍<br> <b>생일</b> 1993년 11월 10일 <br> <b>MBTI</b> INFP <br> <b>지역</b> 서울특별시 은평구 <br> <b>목표</b> "개발자라면서 이것도 몰라요?" 안듣기
+        </section>
+        <hr>
+        <section id="about">
+            <h2>자기소개</h2>
+            <p>안녕하세요 사람들이 어떻게 해야 함께 잘 살 수 있을까?에 대해서<br>연구하고 고민하는걸 좋아하는 사람입니다<br/><br/> 앞으로 9개월동안 잘 배우고 잘 어울리고 배운만큼<br>서비스를 잘 만들어서 취업으로도 창업으로도 충분한 설득력을<br>줄 수 있는 결과물을 만드는게 목표입니다. <br><br/> 잘 어울린다라는 말과는 다르게 굉장히 조용한 편이고<br> 한달남짓 교육생활 보내면서<br> 제가 먼저 말을 걸어본 동기들은 몇 안되는것같기는 하지만<br/><br> 기본적으로 사람을 좋아해서 늘 인사라도 하고싶다라는 마음입니다. <br/><br/><br/>앞으로 남은시간 잘부탁드립니다!</p>
+        </section>
+        <hr>
+        <section id="interest">
+            <h2>관심사</h2>
+            <ul>
+                <li>잎사귀 종류: 말차, 녹차, 민초 등</li>
+                <li>밴드 악기: 기타, 베이스, 드럼, 피아노 등</li>
+                <li>글자: 책읽기, 글쓰기 등</li>
+                <li>IT: 전자기기, 개발, AI 등</li>
+                <li>전쟁과 평화: 각종 전쟁 이슈들이 어떻게 해결되고있는지</li>
+                <li>철학: 인생이 잘 산다는건 무엇인가 등</li>
+                <li>심리: 왜 사랑하지 못할까, 왜 싸울까, 왜 어울리지 못할까, 왜 행복하지 못할까 등</li>
+                <li>예술: 미적인것들을 탐구하는걸 좋아함. 음악, 미술 등  </li>
+                <li>배우기: 다양하게 두루두루 배우는걸 좋아하는것같음  </li>
+            </ul>
+        </section>
+        <hr>
+        <section id="hobby">
+            <h2>취미</h2>
+            <ol type="1">
+                <li>일렉기타 연주하기</li>
+                <li>책 읽기</li>
+                <li>말차종류 신제품 먹기</li>
+                <li>물멍</li>
+            </ol>
+        </section>
+        <hr>
+        <section id="contact">
+            <h2>연락처</h2>
+            <address><p>이메일: <a href="mailto:mjhsyeagk3410@gmail.com"> mjhsyeagk3410@gmail.com</a></p></address>
+            <address><p>GitHub: <a href="https://github.com/mjhsyeagk3410-dot">https://github.com/mjhsyeagk3410-dot</a></p></address>
+        </section>
+        <hr>
+        <form action="#" method="get">
+            <section id="comment">
+            <h2>동기에게 한마디</h2>
+            <p>방명록 남기기</p>
+            <hr>
+            <p>
+                <label for="userNameId">좋아하는 닉네임을 적어주세요*</label>
+                <input type="text" id="userNameId" name="userName" placeholder="예: 민초는싫어" readonly>
+            </p>
+            <label for="emoji">저의 첫인상은 어떤가요?</label>
+            <select id="emoji" name="emoji">
+                <option value="" disabled selected>--선택해주세요--</option>
+                <option value="good">좋아요</option>
+                <option value="so">그냥그래요</option>
+                <option value="bad">별로에요</option>
+            </select> 
+            <p>
+                <label for="message">편하게 하고싶은말 적어주세요</label>
+                <input type="text" id="message" name="message" placeholder="응원합니다" readonly>
+            </p>
+            <p>
+                <input type="checkbox" id="happy" name="happy" value="happy">
+                <label for="happy">행복한 하루 보내세요</label>
+            </p>
+
+            <p>
+                <button type="yes">남길래요</button>
+                <button type="no">삭제할래요</button>
+            </p>
+            </section>
+        </form>
+        <hr>
+    </main>
+    <footer>
+        <p><small>© 2026 서재홍. 작성일: 2026-12-01</small></p>
+    </footer>
+  </body>
+</html>
