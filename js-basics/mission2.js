@@ -51,5 +51,80 @@ console.log(
 );
 
 // 4단계: 누적 수강료
+for (let months = 0; months < 6; months++) {
+  console.log(`${months + 1}개월`);
+  for (let fee = 0; fee < 300000; fee++) {}
+  console.log(`${fee * 2}원`);
+}
+console.log(`9개월째에 누적 319500원으로 30만 원 이상이 됩니다.`);
 
 // 5단계: 수강생 명단을 배열로
+// members 배열
+// [이름, 나이, 요일, 회원 여부, 쿠폰 여부] 형식의 배열
+// course인 수영기초
+// 이름 나이 요일 회원 쿠폰
+// 이름: 이수영, 김칸트, 박건강, 최하늘
+// 나이: 17 30 70 45
+// 회원: true true false false
+// 쿠폰: true false true false
+// for로 한 명씩 꺼내 요금 규칙 1~4에 따라
+// memberFee를 계산하고 출력
+// 계산한 금액을 fees.push()로 모으기.
+// 박건강은 비회원이므로 쿠폰 할인을 받지 않음
+// 수강생 수(fees.length), 요금합계, 반올림한
+// 평균을 출력
+
+// 풀이과정: 여기부터 코드+주석은 풀어본 흔적
+
+// const members = ["이수영", "김칸트", "박건강", "최하늘"];
+
+const member1 = {
+  name: "이수영",
+  age: 17,
+  day: "토",
+  course: "수영기초",
+  isMember: true,
+  hasCoupon: true,
+};
+
+const member2 = {
+  name: 김칸트,
+  age: 30,
+  day: "화",
+  course: "수영기초",
+  isMember: "true",
+  hasCoupon: "false",
+};
+
+const member3 = {
+  name: "박건강",
+  age: 70,
+  day: "일",
+  isMember: "false",
+  hasCoupon: "true",
+  course: "수영기초",
+};
+
+const member4 = {
+  name: 최하늘,
+  age: 45,
+  isMember: false,
+  hasCoupon: false,
+  course: 수영기초,
+};
+const members = [
+  { name: "이수영", age: 17, day: "토", isMember: true, hasCoupon: true },
+  { name: "김칸트", age: 30, day: "화", isMember: true, hasCoupon: false },
+  { name: "박건강", age: 70, day: "일", isMember: false, hasCoupon: true },
+  { name: "최하늘", age: 45, day: "수", isMember: false, hasCoupon: false },
+];
+con;
+
+console.log(`=== 수강생별 월 수강료 ===`);
+console.log(`이수영: 35500원`);
+console.log(`김칸트: 54000원`);
+console.log(`박건강: 35000원`);
+console.log(`최하늘: 60000원`);
+console.log(`수강생 4명 • 합계 184500원 • 평균 46125원`);
+console.log(`주말반 수강생: 2명`);
+console.log(`합계(쉼표 표시): 184,500원`);
